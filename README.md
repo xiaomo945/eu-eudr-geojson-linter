@@ -1,5 +1,7 @@
 # EU EUDR GeoJSON Polygon Linter (TRACES NT)
 
+![EU EUDR GeoJSON Polygon Linter banner](media/banner.png)
+
 Validate **EU Deforestation Regulation (EUDR)** WGS84 `.geojson` / `.json` plot polygons locally inside VS Code before uploading to TRACES NT. Zero coordinates or supplier files leave your machine.
 
 ## Local Rules ($0, Zero Upload)
