@@ -1,0 +1,47 @@
+{
+  "name": "eu-eudr-geojson-linter",
+  "displayName": "EU EUDR GeoJSON Polygon Linter (TRACES NT)",
+  "description": "Free local GeoJSON linter for EU EUDR TRACES NT: catches <6 decimal coordinates, unclosed rings, WGS84 bounds, right-hand winding & self-intersecting polygons.",
+  "version": "1.0.0",
+  "publisher": "flyinghippo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/eu-eudr-geojson-linter.git"
+  },
+  "homepage": "https://tryouraitools.com/tools/eu-eudr-geojson-validator/?utm_source=vscode_mkt&utm_medium=ext&utm_campaign=eu_eudr_2027",
+  "icon": "media/icon.png",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Linters", "Other"],
+  "keywords": ["eudr", "geojson", "traces-nt", "deforestation", "wgs84", "polygon", "rfc-7946", "supply-chain", "sarif", "eu-compliance"],
+  "activationEvents": [
+    "onCommand:euEudr.scanWorkspace",
+    "onCommand:euEudr.exportSarif",
+    "onCommand:euEudr.openWebTool",
+    "onCommand:euEudr.openUpgrade",
+    "onCommand:euEudr.copyExpenseNote",
+    "onView:euEudrView",
+    "onLanguage:json",
+    "onLanguage:jsonc"
+  ],
+  "main": "./src/extension.js",
+  "scripts": {
+    "test": "node --test tests/eudr.test.mjs",
+    "package": "node scripts/build-vsix.mjs"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [{ "id": "eu-eudr-geojson-linter", "title": "EU EUDR GeoJSON", "icon": "media/sidebar-icon.svg" }]
+    },
+    "views": {
+      "eu-eudr-geojson-linter": [{ "id": "euEudrView", "name": "TRACES NT Preflight" }]
+    },
+    "commands": [
+      { "command": "euEudr.scanWorkspace", "title": "EU EUDR: Lint GeoJSON Polygons Locally (Zero Upload)" },
+      { "command": "euEudr.exportSarif", "title": "EU EUDR: Export SARIF 2.1.0 Audit Report" },
+      { "command": "euEudr.openWebTool", "title": "EU EUDR: Open Interactive Web GeoJSON Validator" },
+      { "command": "euEudr.openUpgrade", "title": "EU EUDR: Unlock $9 30d Solo or $49 90d Team Pass" },
+      { "command": "euEudr.copyExpenseNote", "title": "EU EUDR: Copy 60s Manager Expense Note (EU VAT / Beleg)" }
+    ]
+  }
+}
