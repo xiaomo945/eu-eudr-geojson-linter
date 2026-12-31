@@ -23,3 +23,7 @@ Validate **EU Deforestation Regulation (EUDR)** WGS84 `.geojson` / `.json` plot 
 - **Key Claim & `mcp.json`**: `https://einvoice-api.tryouraitools.com/claim`
 
 > Technical GeoJSON geometry preflight only; not legal advice or TRACES NT certification.
+
+## Feedback & Reviews
+
+Found a real issue caught before CI/prod? Please [leave a quick review on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-eudr-geojson-linter&ssr=false#review-details) (or open a GitHub issue) so we can prioritize new checks.
