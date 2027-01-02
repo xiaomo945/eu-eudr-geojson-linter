@@ -4,6 +4,11 @@
 
 **[Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-eudr-geojson-linter)** · Quick Open: `ext install flyinghippo.eu-eudr-geojson-linter`
 
+```bash
+code --install-extension flyinghippo.eu-eudr-geojson-linter
+```
+
+
 
 Validate **EU Deforestation Regulation (EUDR)** WGS84 `.geojson` / `.json` plot polygons locally inside VS Code before uploading to TRACES NT. Zero coordinates or supplier files leave your machine.
 
