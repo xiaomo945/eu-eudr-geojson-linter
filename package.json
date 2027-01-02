@@ -2,7 +2,7 @@
   "name": "eu-eudr-geojson-linter",
   "displayName": "EU EUDR GeoJSON Polygon Linter (TRACES NT)",
   "description": "Free local GeoJSON linter for EU EUDR TRACES NT: catches <6 decimal coordinates, unclosed rings, WGS84 bounds, right-hand winding & self-intersecting polygons.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "flyinghippo",
   "license": "MIT",
   "repository": {

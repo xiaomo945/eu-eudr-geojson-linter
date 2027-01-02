@@ -1,5 +1,7 @@
 # EU EUDR GeoJSON Polygon Linter (TRACES NT)
 
+> **Free Local Preflight** (coordinates stay on disk) | **[Free Browser Score + $9 72h Web Pass](https://tryouraitools.com/tools/eu-eudr-geojson-validator/?utm_source=github&utm_medium=readme_top&utm_campaign=eu_eudr_2027)** | **[$9 30d Hosted MCP Solo (1,000 calls)](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx)** · **[$49 90d Team Pass (5 devs, 15,000 calls)](https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce)** (one-time, zero auto-renew, shared across 5 Track B gateways; excludes `eu-trade-api.tryouraitools.com`) · **[Claim API Key](https://einvoice-api.tryouraitools.com/claim)**
+
 ![EU EUDR GeoJSON Polygon Linter banner](media/banner.png)
 
 **[Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-eudr-geojson-linter)** · Quick Open: `ext install flyinghippo.eu-eudr-geojson-linter`
@@ -23,9 +25,9 @@ Validate **EU Deforestation Regulation (EUDR)** WGS84 `.geojson` / `.json` plot 
 
 ## Optional Companion Web Tool & Hosted MCP Passes
 - **Web Validator (`2 free calls/day per IP`)**: [tryouraitools.com/tools/eu-eudr-geojson-validator/](https://tryouraitools.com/tools/eu-eudr-geojson-validator/?utm_source=github&utm_medium=readme&utm_campaign=eu_eudr_2027)
-- **30-Day Solo Pass (`$9` one-time, 1,000 checks, zero auto-renew)**: `https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx`
-- **90-Day Team Pass (`$49` one-time, up to 5 devs, 15,000 shared checks, zero auto-renew)**: `https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce`
-- **Key Claim & `mcp.json`**: `https://einvoice-api.tryouraitools.com/claim`
+- **30-Day Solo Pass (`$9` one-time, 1,000 checks, zero auto-renew)**: [Get $9 30d Solo Pass](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx)
+- **90-Day Team Pass (`$49` one-time, up to 5 devs, 15,000 shared checks, zero auto-renew)**: [Get $49 90d Team Pass](https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce)
+- **Key Claim & `mcp.json`**: [einvoice-api.tryouraitools.com/claim](https://einvoice-api.tryouraitools.com/claim) (shared across 5 Track B KV gateways; excludes `eu-trade-api.tryouraitools.com`)
 
 > Technical GeoJSON geometry preflight only; not legal advice or TRACES NT certification.
 

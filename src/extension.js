@@ -24,6 +24,7 @@ const EXPENSE_NOTE = [
 let lastFindings = [];
 let diagnostics = null;
 let treeProvider = null;
+let promptedUpgrade = false;
 
 function isCandidate(filePath) {
   const lower = filePath.toLowerCase();
@@ -68,7 +69,7 @@ function activate(context) {
   context.subscriptions.push(
     diagnostics,
     vscode.window.registerTreeDataProvider('euEudrView', treeProvider),
-    vscode.commands.registerCommand('euEudr.scanWorkspace', () => {
+    vscode.commands.registerCommand('euEudr.scanWorkspace', async () => {
       diagnostics.clear();
       const ws = vscode.workspace.workspaceFolders && vscode.workspace.workspaceFolders[0];
       let files = ws ? collectFiles(ws.uri.fsPath) : [];
@@ -90,7 +91,16 @@ function activate(context) {
         }
       }
       treeProvider.refresh();
-      vscode.window.showInformationMessage(`EU EUDR Linter: scanned ${files.length} file(s), ${lastFindings.length} finding(s). Technical preflight only.`);
+      const msg = `EU EUDR Linter: scanned ${files.length} file(s), ${lastFindings.length} finding(s). Technical preflight only.`;
+      if (lastFindings.length > 0 && !promptedUpgrade) {
+        promptedUpgrade = true;
+        const pick = await vscode.window.showInformationMessage(msg, 'Browser Free Score', 'Get $9 Solo (30d)', 'Get $49 Team (90d)');
+        if (pick === 'Browser Free Score') vscode.env.openExternal(vscode.Uri.parse(WEB_TOOL_URL));
+        else if (pick === 'Get $9 Solo (30d)') vscode.env.openExternal(vscode.Uri.parse(SOLO_PASS_9_URL));
+        else if (pick === 'Get $49 Team (90d)') vscode.env.openExternal(vscode.Uri.parse(TEAM_PASS_49_URL));
+      } else {
+        vscode.window.showInformationMessage(msg);
+      }
     }),
     vscode.commands.registerCommand('euEudr.exportSarif', () => {
       const ws = vscode.workspace.workspaceFolders && vscode.workspace.workspaceFolders[0];
